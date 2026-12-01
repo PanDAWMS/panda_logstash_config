@@ -64,13 +64,6 @@ filebeat.inputs:
     type: pilotrequest
   paths:
     - /var/log/panda/panda-PilotRequests.log
-######### panda-AddProcess.log #########
-- type: log
-  enabled: true
-  fields:
-    type: addprocess
-  paths:
-    - /var/log/panda/panda-add_process.log.log
 ######### panda-adder.log #########
 - type: log
   enabled: true
@@ -101,14 +94,6 @@ filebeat.inputs:
     type: runrebro
   paths:
     - /var/log/panda/panda-runRebro.log
-######### panda-Configurator_DBIF.log #########
-- type: log
-  enabled: true
-  exclude_lines: ['DEBUG']
-  fields:
-    type: configuratordbif
-  paths:
-    - /var/log/panda/panda-Configurator_DBIF.log
 ######### panda-CopyArchive.log #########
 - type: log
   enabled: true
@@ -146,13 +131,6 @@ filebeat.inputs:
     type: finisher
   paths:
     - /var/log/panda/panda-finisher.log
-######### panda-Initializer.log #########
-- type: log
-  enabled: true
-  fields:
-    type: initialize
-  paths:
-    - /var/log/panda/panda-Initializer.log
 ######### panda-Notifier.log #########
 - type: log
   enabled: true
